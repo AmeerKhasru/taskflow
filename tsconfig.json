@@ -1,10 +1,10 @@
 {
 	"compilerOptions": {
 		"target": "esnext",
-		"module": "nodenext",
-		"types": ["node"],
-		"outDir": "./dist",
-		"rootDir": ".",
+		"module": "preserve",
+		"moduleResolution": "bundler",
+		"types": ["node", "bun"],
+		"noEmit": true,
 
 		"strict": true,
 		"noUncheckedIndexedAccess": true,
