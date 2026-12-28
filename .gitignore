@@ -10,7 +10,10 @@ dist/
 
 # OS & Editors
 .DS_Store
-.vscode/
+Thumbs.db
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
 .idea/
 
 # Logs & Testing
